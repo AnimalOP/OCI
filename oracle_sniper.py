@@ -178,6 +178,7 @@ def send_email(subject, body):
 
 
 def is_capacity_error(err):
+    print(f"{err.code} {err.message}".lower())
     return "capacity" in f"{err.code} {err.message}".lower()
 
 
